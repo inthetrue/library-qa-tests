@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.020" timestamp="2026-11-30T16:14:39.914926+05:00" hostname="MacBook-Pro-Egor.local"><testcase classname="tests.test_statistics" name="test_zero_price_active_book_keeps_its_title" time="0.003"><failure message="AssertionError: assert '' == 'Книга А'&#10;  &#10;  - Книга А">app = {'__name__': '&lt;run_path&gt;', '__doc__': None, '__package__': '', '__loader__': None, ...}
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.020" timestamp="2026-11-30T16:14:39.914926+05:00"><testcase classname="tests.test_statistics" name="test_zero_price_active_book_keeps_its_title" time="0.003"><failure message="AssertionError: assert '' == 'Книга А'&#10;  &#10;  - Книга А">app = {'__name__': '&lt;run_path&gt;', '__doc__': None, '__package__': '', '__loader__': None, ...}
 sample = {'books': [{'id': 1, 'title': 'Книга А', 'author': 'Автор А', 'year': 2000, ...}], 'readers': [{'id': 10, 'name': 'Анн...id': 20, 'name': 'Борис'}, {'id': 30, 'name': 'Вера'}], 'loans': [{'book_id': 1, 'reader_id': 10, 'status': 'active'}]}
 
     @pytest.mark.xfail(strict=True, reason='LIB-01: active zero-price book has no title in the maximum')
@@ -14,4 +14,4 @@ E       AssertionError: assert '' == 'Книга А'
 E         
 E         - Книга А
 
-/Users/egor/Documents/universitydocs/it/kt3/Homework3/tests/test_statistics.py:106: AssertionError</failure></testcase></testsuite></testsuites>
+tests/test_statistics.py:106: AssertionError</failure></testcase></testsuite></testsuites>
