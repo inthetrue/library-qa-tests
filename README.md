@@ -96,6 +96,7 @@ Windows:
 
 ## Файлы проекта
 
+- [task.docx](task.docx): исходное условие задания.
 - [main.py](main.py): исходная программа лабораторной.
 - [library.json](library.json): исходные данные из задания.
 - [report.json](report.json): пример результата программы.
