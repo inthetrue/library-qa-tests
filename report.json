@@ -1,0 +1,133 @@
+{
+    "summary": {
+        "total_books": 20,
+        "total_readers": 8,
+        "total_loans": 180,
+        "active_loans": 34,
+        "total_debt": 16800
+    },
+    "top_readers": [
+        {
+            "name": "Васильева Ольга",
+            "active_books": 6,
+            "total_cost": 3000,
+            "most_expensive_book": "Властелин колец"
+        },
+        {
+            "name": "Петрова Анна",
+            "active_books": 6,
+            "total_cost": 2790,
+            "most_expensive_book": "Гарри Поттер и философский камень"
+        },
+        {
+            "name": "Сидоров Сергей",
+            "active_books": 5,
+            "total_cost": 3020,
+            "most_expensive_book": "Властелин колец"
+        },
+        {
+            "name": "Смирнов Алексей",
+            "active_books": 5,
+            "total_cost": 2360,
+            "most_expensive_book": "Гарри Поттер и философский камень"
+        },
+        {
+            "name": "Иванов Иван",
+            "active_books": 4,
+            "total_cost": 2020,
+            "most_expensive_book": "Гарри Поттер и Тайная комната"
+        }
+    ],
+    "genre_statistics": {
+        "роман": {
+            "book_count": 9,
+            "total_value": 4600,
+            "popularity": 77
+        },
+        "повесть": {
+            "book_count": 2,
+            "total_value": 630,
+            "popularity": 21
+        },
+        "поэма": {
+            "book_count": 1,
+            "total_value": 420,
+            "popularity": 10
+        },
+        "комедия": {
+            "book_count": 1,
+            "total_value": 300,
+            "popularity": 11
+        },
+        "фантастика": {
+            "book_count": 2,
+            "total_value": 950,
+            "popularity": 19
+        },
+        "антиутопия": {
+            "book_count": 1,
+            "total_value": 520,
+            "popularity": 5
+        },
+        "притча": {
+            "book_count": 1,
+            "total_value": 350,
+            "popularity": 8
+        },
+        "фэнтези": {
+            "book_count": 3,
+            "total_value": 2420,
+            "popularity": 29
+        }
+    },
+    "debtors": [
+        {
+            "name": "Иванов Иван",
+            "books_taken": 24,
+            "books_not_returned": 4,
+            "debt_amount": 2020
+        },
+        {
+            "name": "Петрова Анна",
+            "books_taken": 22,
+            "books_not_returned": 6,
+            "debt_amount": 2790
+        },
+        {
+            "name": "Сидоров Сергей",
+            "books_taken": 22,
+            "books_not_returned": 5,
+            "debt_amount": 3020
+        },
+        {
+            "name": "Кузнецова Елена",
+            "books_taken": 23,
+            "books_not_returned": 3,
+            "debt_amount": 1140
+        },
+        {
+            "name": "Смирнов Алексей",
+            "books_taken": 22,
+            "books_not_returned": 5,
+            "debt_amount": 2360
+        },
+        {
+            "name": "Васильева Ольга",
+            "books_taken": 19,
+            "books_not_returned": 6,
+            "debt_amount": 3000
+        },
+        {
+            "name": "Попов Дмитрий",
+            "books_taken": 32,
+            "books_not_returned": 2,
+            "debt_amount": 1150
+        },
+        {
+            "name": "Соколова Мария",
+            "books_taken": 16,
+            "books_not_returned": 3,
+            "debt_amount": 1320
+        }
+    ]
+}
